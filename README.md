@@ -114,7 +114,16 @@ python -m pip install -r requirements.txt
 
 ## Citation
 
-The manuscript is currently under review. A formal citation will be added after publication. During this partial public release, please cite the repository and the Hugging Face dataset page when referencing the released code or dataset.
+If you find this dataset or code useful in your research, please consider citing our work:
+
+```bibtex
+@article{zhang2026benchmark,
+  title   = {A Benchmark Dataset for MLLM-Generated Image Detection: GPT Image2 & Nano Banana2},
+  author  = {Zhang, Zirui and Yu, Yinbo and Guan, Donghai and Tian, Chunwei and Zhang, Daoqiang and Zhu, Qi},
+  journal = {arXiv preprint arXiv:2608.01258},
+  year    = {2026}
+}
+```
 
 ## License
 
